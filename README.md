@@ -2,6 +2,12 @@
 
 A Telegram bot that collects client requests and sends them to the business owner. Written in Python (aiogram 3).
 
+## Demo
+
+[![Telegram Request Bot demo](https://img.youtube.com/vi/p0NQFBqe15M/maxresdefault.jpg)](https://youtu.be/p0NQFBqe15M)
+
+▶ Watch on YouTube: https://youtu.be/p0NQFBqe15M
+
 ## Features
 
 - Main menu with buttons: **Leave a request**, **Services**, **Contacts**
